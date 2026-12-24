@@ -1,0 +1,222 @@
+{
+ "cc|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "cc|hgb|class_weights": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "cc|hgb|smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "cc|hgb|adasyn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "cc|hgb|borderline": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "cc|hgb|smote_enn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "cc|hgb|smote_tomek": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "cc|hgb|ec_smote": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|class_weights": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|adasyn": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|borderline": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|smote_enn": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|smote_tomek": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "ieee|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "baf|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|smote": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|adasyn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|borderline": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|smote_enn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|smote_tomek": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf|hgb|ec_smote": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "sparkov|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|class_weights": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|adasyn": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|borderline": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|smote_enn": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|smote_tomek": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "sparkov|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "paysim|hgb|none": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|class_weights": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 63
+ },
+ "paysim|hgb|smote": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|adasyn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|borderline": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|smote_enn": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|smote_tomek": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "paysim|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "baf_v1|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v1|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v1|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v2|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v2|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v2|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v3|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v3|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "baf_v3|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v4|hgb|none": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v4|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v4|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v5|hgb|none": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 15
+ },
+ "baf_v5|hgb|class_weights": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ },
+ "baf_v5|hgb|ec_smote": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15
+ }
+}
