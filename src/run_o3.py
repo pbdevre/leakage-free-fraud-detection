@@ -1,4 +1,4 @@
-"""Objective 3 (detection part): LR, RF, ET, HGB and CS-HStack on five datasets (Paper A).
+"""Objective 3 (detection part): LR, RF, ET, HGB and CS-HStack on five datasets.
 
     python run_o3.py                                # all detectors, all datasets, 5 seeds (resumes)
     python run_o3.py --detectors cshstack --seeds 0 1 2

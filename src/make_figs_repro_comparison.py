@@ -1,9 +1,9 @@
 """Figures 4 and 7 of the paper.
 Fig 4: F1 (validation-chosen threshold) of the seven documented pipelines along the reproduction ladder.
 Fig 7: PR-AUC gain of CS-HStack over each rebuilt pipeline (documented settings), Holm-corrected marks.
-Output: results/paperA_figs/fig4_reproduction_rev.png, fig7_headtohead_rev.png"""
+Output: results/figures/fig4_reproduction_rev.png, fig7_headtohead_rev.png"""
 import os, numpy as np, pandas as pd
-from make_paperA_figs import plt, save, BLUE, ORANGE, GREY, DARK, DSN, DS, TwoSlopeNorm, R
+from make_figures import plt, save, BLUE, ORANGE, GREY, DARK, DSN, DS, TwoSlopeNorm, R
 
 # ---------- Fig 4
 t = pd.read_csv(os.path.join(R, "repro_v2_table3.csv"))

@@ -46,7 +46,7 @@ Run the commands from the repository root. Each script resumes where it stopped.
 | Statistics: two PR-AUC statistics, ranks, Friedman (Tables 4, 6, S7) | `python src/stats_tables.py` |
 | Holm families, block and cluster bootstrap (Table S10) | `python src/stats_holm_families.py`, `python src/stats_dependence_bootstrap.py` |
 | Review budgets, entity holdout (Table S11) | `python src/eval_review_budgets.py`, `python src/eval_entity_holdout.py` |
-| Figures | `python src/make_paperA_figs.py`, `python src/make_figs_repro_comparison.py` |
+| Figures | `python src/make_figures.py`, `python src/make_figs_repro_comparison.py` |
 | Supplementary tables | `python src/make_supplement.py` |
 
 **Outputs:**

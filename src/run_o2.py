@@ -1,4 +1,4 @@
-"""Objective 2: imbalance handling on five datasets (Paper A).
+"""Objective 2: imbalance handling on five datasets.
 
 Usage (cloud or laptop):
     python run_o2.py                          # everything (resumes where it stopped)

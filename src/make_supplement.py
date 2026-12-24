@@ -72,5 +72,5 @@ sc=pd.read_csv(R+'stack_cost.csv'); o.append("\n**Table S12c. Realised test cost
 E=pd.read_csv(L+'ec_ablation.csv').groupby(['dataset','variant'])[['pr_auc','pass_rate','expl_cos_vs_none','expl_top5_jaccard_vs_none']].mean().reset_index()
 o.append("\n**Table S13. EC-SMOTE filter ablation, all measures (mean of five seeds)**\n\n"+md(E,4))
 cp=pd.read_csv(L+'ec_compactness.csv'); o.append("\n**Table S14. Local compactness of training frauds**\n\n"+md(cp,3))
-open('results/Supplementary_PaperA_rev1.md','w').write("\n".join(o))
+open('results/Supplementary_Material.md','w').write("\n".join(o))
 print('ok')
