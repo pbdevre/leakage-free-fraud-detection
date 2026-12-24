@@ -1,4 +1,4 @@
-# Leakage-free evaluation of financial fraud detection (Paper A)
+# Leakage-free evaluation of financial fraud detection
 
 This repository holds the code and result tables for:
 
