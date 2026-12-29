@@ -38,8 +38,8 @@ Run the commands from the repository root. Each script resumes where it stopped.
 | Table 6, Fig. 6 (detectors, CS-HStack) | `python src/run_o3.py` then `python src/summarise_o3.py` |
 | Tables 3, 3b, Fig. 4 (reproduction ladder) | `python src/run_repro_v2.py` then `python src/summarise_repro_v2.py` |
 | Table 7, Fig. 7 (published pipelines, real XGBoost/LightGBM/CatBoost) | `python src/run_compare_v2.py` then `python src/summarise_compare_v2.py` |
-| Table 8 (EC-SMOTE filter ablation, compactness) | `python src/run_ec_ablation.py` |
-| Table 9 (CS-HStack ablation, latency, calibration, cost) | `python src/run_stack_ablation.py` then `python src/summarise_stack_ablation.py` |
+| Table 4b (EC-SMOTE filter ablation, compactness) | `python src/run_ec_ablation.py` |
+| Table 6b (CS-HStack ablation, latency, calibration, cost) | `python src/run_stack_ablation.py` then `python src/summarise_stack_ablation.py` |
 | Table 2b checks, Table S4 (PaySim ties, label delay) | `python src/run_split_sensitivity.py` |
 | Table S5 (fold-wise preprocessing) | `python src/run_foldwise_check.py --datasets ieee` |
 | Table S12 (forward chaining) | `python src/run_forward_chain.py` |
