@@ -45,6 +45,7 @@ Run the commands from the repository root. Each script resumes where it stopped.
 | Table S12 (forward chaining) | `python src/run_forward_chain.py` |
 | Statistics: two PR-AUC statistics, ranks, Friedman (Tables 4, 6, S7) | `python src/stats_tables.py` |
 | Holm families, block and cluster bootstrap (Table S10) | `python src/stats_holm_families.py`, `python src/stats_dependence_bootstrap.py` |
+| Block and cluster bootstrap against the rebuilt pipelines (Table S10e) | `python src/run_bootstrap_v2.py` (needs `results/cshstack_test_scores.npz` and the predictions from `run_compare_v2.py`) |
 | Review budgets, entity holdout (Table S11) | `python src/eval_review_budgets.py`, `python src/eval_entity_holdout.py` |
 | Figures | `python src/make_figures.py`, `python src/make_figs_repro_comparison.py` |
 | Supplementary tables | `python src/make_supplement.py` |

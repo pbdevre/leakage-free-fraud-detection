@@ -1,0 +1,10 @@
+item,agree,pct,kappa
+Time-aware split,12/12,100,1.0
+Resampling vs split,8/12,67,0.52
+Accuracy as headline,11/12,92,0.62
+PR-AUC reported,12/12,100,1.0
+MCC reported,12/12,100,1.0
+Explanation quality measured,11/12,92,0.75
+Code released,11/12,92,0.48
+More than one dataset,11/12,92,0.8
+Repeated runs / variance,9/12,75,0.53

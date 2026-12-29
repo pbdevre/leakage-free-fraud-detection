@@ -69,10 +69,10 @@ def fig2_pipeline():
 
 
 def fig3_audit():
-    rows = [("Time-aware (chronological) split", 11, 59), ("Resampling before split or contradictory", 11, 39),
-            ("Resampling placement not stated", 24, 39), ("Accuracy as headline metric", 27, 59),
-            ("PR-AUC reported", 11, 59), ("MCC reported", 3, 59), ("Repeated runs or variance", 19, 59),
-            ("More than one dataset", 16, 59), ("Code released", 8, 59)]
+    rows = [("Time-aware (chronological) split", 11, 59), ("Resampling before split or contradictory", 12, 38),
+            ("Resampling placement not stated", 21, 38), ("Accuracy as headline metric", 27, 59),
+            ("PR-AUC reported", 11, 59), ("MCC reported", 3, 59), ("Repeated runs or variance", 21, 59),
+            ("More than one dataset", 16, 59), ("Code released", 9, 59)]
     fig, ax = plt.subplots(figsize=(6.3, 3.1))
     y = np.arange(len(rows))[::-1]
     v = [100 * a / b for _, a, b in rows]

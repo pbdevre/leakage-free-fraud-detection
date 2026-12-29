@@ -1,0 +1,12 @@
+ID,item,coder1,coder2
+P33,Resampling vs split,Not stated,Train only (documented)
+P54,Resampling vs split,Not stated,Before split or contradictory
+P55,Resampling vs split,No resampling,Train only (documented)
+P59,Resampling vs split,Not stated,No resampling
+P50,Accuracy as headline,Yes,No
+P59,Explanation quality measured,n/a,Partial
+P59,Code released,Not stated,Yes
+P54,More than one dataset,No,Yes
+P08,Repeated runs / variance,No,Yes
+P43,Repeated runs / variance,No,Yes
+P45,Repeated runs / variance,No,Yes
